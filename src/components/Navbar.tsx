@@ -20,8 +20,6 @@ const NAV_ITEMS = [
 const COLOR_THEME_CONFIG: Record<ColorTheme, { label: string; dot: string }> = {
     default: { label: "Default", dot: "#111111" },
     cream: { label: "Cream", dot: "#955623" },
-    red: { label: "Red", dot: "#d44040" },
-    blue: { label: "Blue", dot: "#2e6bc4" },
 };
 
 function Path({ d }: { d: string }) {
@@ -62,7 +60,7 @@ export default function Navbar() {
     const modeLabel = mode === "dark" ? "Dark" : mode === "light" ? "Light" : "System";
 
     /* Color theme cycle */
-    const COLOR_CYCLE: ColorTheme[] = ["default", "cream", "red", "blue"];
+    const COLOR_CYCLE: ColorTheme[] = ["default", "cream"];
     const cycleColorTheme = () => {
         const idx = COLOR_CYCLE.indexOf(colorTheme);
         setColorTheme(COLOR_CYCLE[(idx + 1) % COLOR_CYCLE.length]);

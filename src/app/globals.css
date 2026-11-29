@@ -74,105 +74,21 @@
 
 /* ─── Cream · Dark ─────────────────────────────────────────────── */
 [data-color-theme="cream"][data-theme="dark"] {
-    --bg: #1a1510;
-    --bg-surface: #211b14;
-    --bg-elevated: #2a221a;
-    --text-primary: #d4a574;
-    --text-muted: #a07850;
-    --text-faint: rgba(160, 120, 80, 0.45);
-    --accent: #d4a574;
-    --accent-hover: #e0b88a;
-    --border: rgba(212, 165, 116, 0.12);
-    --border-strong: rgba(212, 165, 116, 0.2);
-    --dot-color: rgba(212, 165, 116, 0.14);
+    --bg: #141210;
+    --bg-surface: #1b1815;
+    --bg-elevated: #211e1a;
+    --text-primary: #f2ebe1;
+    --text-muted: #9c9286;
+    --text-faint: rgba(156, 146, 134, 0.55);
+    --accent: #d99a5b;
+    --accent-hover: #e6ad74;
+    --border: rgba(242, 235, 225, 0.08);
+    --border-strong: rgba(242, 235, 225, 0.14);
+    --dot-color: rgba(217, 154, 91, 0.14);
     --shadow: rgba(0, 0, 0, 0.5);
     --shadow-strong: rgba(0, 0, 0, 0.75);
-    --navbar-bg: rgba(26, 21, 16, 0.88);
-    --navbar-bg-solid: rgba(26, 21, 16, 0.97);
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   RED THEME  (Kırmızı)
-   ═══════════════════════════════════════════════════════════════ */
-
-/* ─── Red · Light ──────────────────────────────────────────────── */
-[data-color-theme="red"] {
-    --bg: #fdf5f5;
-    --bg-surface: #f5eaea;
-    --bg-elevated: #ffffff;
-    --text-primary: #d44040;
-    --text-muted: #b85555;
-    --text-faint: rgba(184, 85, 85, 0.5);
-    --accent: #d44040;
-    --accent-hover: #c03535;
-    --border: rgba(212, 64, 64, 0.1);
-    --border-strong: rgba(212, 64, 64, 0.18);
-    --dot-color: rgba(212, 64, 64, 0.18);
-    --shadow: rgba(212, 64, 64, 0.08);
-    --shadow-strong: rgba(212, 64, 64, 0.15);
-    --navbar-bg: rgba(253, 245, 245, 0.88);
-    --navbar-bg-solid: rgba(253, 245, 245, 0.97);
-}
-
-/* ─── Red · Dark ───────────────────────────────────────────────── */
-[data-color-theme="red"][data-theme="dark"] {
-    --bg: #110808;
-    --bg-surface: #1a0e0e;
-    --bg-elevated: #241515;
-    --text-primary: #f06060;
-    --text-muted: #c05050;
-    --text-faint: rgba(192, 80, 80, 0.45);
-    --accent: #f06060;
-    --accent-hover: #ff7878;
-    --border: rgba(240, 96, 96, 0.1);
-    --border-strong: rgba(240, 96, 96, 0.16);
-    --dot-color: rgba(240, 96, 96, 0.14);
-    --shadow: rgba(0, 0, 0, 0.5);
-    --shadow-strong: rgba(0, 0, 0, 0.75);
-    --navbar-bg: rgba(17, 8, 8, 0.88);
-    --navbar-bg-solid: rgba(17, 8, 8, 0.97);
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   BLUE THEME  (Mavi)
-   ═══════════════════════════════════════════════════════════════ */
-
-/* ─── Blue · Light ─────────────────────────────────────────────── */
-[data-color-theme="blue"] {
-    --bg: #f3f6fb;
-    --bg-surface: #e6ecf5;
-    --bg-elevated: #ffffff;
-    --text-primary: #2e6bc4;
-    --text-muted: #4a78b0;
-    --text-faint: rgba(74, 120, 176, 0.5);
-    --accent: #2e6bc4;
-    --accent-hover: #245aaa;
-    --border: rgba(46, 107, 196, 0.12);
-    --border-strong: rgba(46, 107, 196, 0.2);
-    --dot-color: rgba(46, 107, 196, 0.18);
-    --shadow: rgba(46, 107, 196, 0.08);
-    --shadow-strong: rgba(46, 107, 196, 0.16);
-    --navbar-bg: rgba(243, 246, 251, 0.88);
-    --navbar-bg-solid: rgba(243, 246, 251, 0.97);
-}
-
-/* ─── Blue · Dark ──────────────────────────────────────────────── */
-[data-color-theme="blue"][data-theme="dark"] {
-    --bg: #090c12;
-    --bg-surface: #0f1420;
-    --bg-elevated: #151c2c;
-    --text-primary: #5a9cf0;
-    --text-muted: #4878b8;
-    --text-faint: rgba(72, 120, 184, 0.45);
-    --accent: #5a9cf0;
-    --accent-hover: #78b4ff;
-    --border: rgba(90, 156, 240, 0.1);
-    --border-strong: rgba(90, 156, 240, 0.16);
-    --dot-color: rgba(90, 156, 240, 0.14);
-    --shadow: rgba(0, 0, 0, 0.5);
-    --shadow-strong: rgba(0, 0, 0, 0.75);
-    --navbar-bg: rgba(9, 12, 18, 0.88);
-    --navbar-bg-solid: rgba(9, 12, 18, 0.97);
+    --navbar-bg: rgba(20, 18, 16, 0.88);
+    --navbar-bg-solid: rgba(20, 18, 16, 0.97);
 }
 
 /* ─── Base ───────────────────────────────────────────────────── */

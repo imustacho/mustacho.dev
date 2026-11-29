@@ -93,7 +93,7 @@ const themeScript = `
         document.documentElement.setAttribute('data-theme', theme);
         document.documentElement.style.colorScheme = theme;
 
-        if (['default', 'cream', 'red', 'blue'].indexOf(colorTheme) === -1) {
+        if (['default', 'cream'].indexOf(colorTheme) === -1) {
             colorTheme = (theme === 'dark') ? 'default' : 'cream';
         }
         document.documentElement.setAttribute('data-color-theme', colorTheme);

@@ -1,6 +1,6 @@
 export type ThemeMode = "light" | "dark" | "system";
 export type ResolvedTheme = "light" | "dark";
-export type ColorTheme = "default" | "cream" | "red" | "blue";
+export type ColorTheme = "default" | "cream";
 
 type PreferenceKey = "mustacho-theme-mode" | "mustacho-color-theme";
 const memory = new Map<PreferenceKey, string>();
@@ -21,7 +21,7 @@ export function getThemeSnapshot() {
         ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
         : mode;
     const savedColor = readPreference("mustacho-color-theme");
-    const color = savedColor && ["default", "cream", "red", "blue"].includes(savedColor)
+    const color = savedColor && ["default", "cream"].includes(savedColor)
         ? savedColor : theme === "dark" ? "default" : "cream";
     return `${mode}:${theme}:${color}`;
 }

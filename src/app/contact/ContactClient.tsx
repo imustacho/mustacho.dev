@@ -22,8 +22,6 @@ const BOOT_MESSAGES: HistoryItem[] = [
 const lightTerminalColors: Record<ColorTheme, { output: string; info: string }> = {
     default: { output: "#374151", info: "#17647a" },
     cream: { output: "#49382d", info: "#235f73" },
-    red: { output: "#493438", info: "#5b508c" },
-    blue: { output: "#28384f", info: "#176978" },
 };
 
 export default function ContactClient() {
