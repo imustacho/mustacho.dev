@@ -1,1 +1,1 @@
-export const SITE_IMAGE_URL = "/newmasc.webp";
+export const SITE_IMAGE_URL = "/mascot.webp";

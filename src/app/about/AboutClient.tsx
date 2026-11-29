@@ -60,7 +60,7 @@ export default function AboutClient() {
                             style={{ borderColor: "var(--border-strong)", boxShadow: "0 16px 48px var(--shadow-strong)" }}
                         >
                             <Image
-                                src="/newmasc.webp"
+                                src="/mascot.webp"
                                 alt="Mustacho"
                                 width={144}
                                 height={144}
