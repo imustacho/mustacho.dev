@@ -1,6 +1,5 @@
 "use client";
 
-import { SITE_IMAGE_URL } from "@/lib/site-image";
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import {
@@ -61,7 +60,8 @@ export default function AboutClient() {
                             style={{ borderColor: "var(--border-strong)", boxShadow: "0 16px 48px var(--shadow-strong)" }}
                         >
                             <Image
-                                src={SITE_IMAGE_URL}
+                                src="/profile.svg"
+                                unoptimized
                                 alt="Mustacho"
                                 width={144}
                                 height={144}
