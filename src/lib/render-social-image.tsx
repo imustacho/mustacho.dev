@@ -2,21 +2,17 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { SOCIAL_IMAGE_SIZE } from "@/lib/social-image";
+import { mustachePath } from "@/lib/mustache";
 import type { SocialCard } from "@/lib/social-cards";
 
 const ink = "#955623";
 const muted = "#7a451b";
 const paper = "#f5efe6";
 
-const mustachePath = "M6720 5963 c-266 -26 -415 -82 -850 -319 -439 -239 -707 -312 -1180 -321 -285 -6 -290 -7 -290 -72 1 -126 106 -329 252 -486 468 -501 1323 -703 2078 -490 279 78 523 206 808 422 178 135 144 133 289 18 143 -113 326 -230 466 -300 498 -245 1080 -291 1632 -129 355 105 661 293 849 523 116 142 216 343 216 434 0 78 0 78 -302 81 -295 3 -394 16 -615 80 -194 57 -323 115 -658 297 -324 175 -479 233 -699 259 -249 30 -517 -37 -754 -187 -65 -41 -212 -154 -232 -178 -22 -26 -47 -17 -129 49 -302 244 -589 348 -881 319z";
-
 function Mustache({ width }: { width: number }) {
     return (
-        // The original tight viewBox crops the lower curves; include padding on all sides.
-        <svg width={width} height={width * 240 / 740} viewBox="400 390 740 240" fill={ink}>
-            <g transform="translate(0,1024) scale(0.1,-0.1)">
-                <path d={mustachePath} />
-            </g>
+        <svg width={width} height={width * 303 / 1000} viewBox="0 0 1000 303" fill={ink}>
+            <path d={mustachePath()} />
         </svg>
     );
 }
