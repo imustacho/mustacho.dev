@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 import { mustachePath } from "@/lib/mustache";
 
 const VIEWBOX_W = 1000;
-const SVG_LEFT_X = 25;
+const SVG_LEFT_X = 0;
 const SVG_RIGHT_X = VIEWBOX_W - SVG_LEFT_X;
 const SVG_MID_X = VIEWBOX_W / 2;
 

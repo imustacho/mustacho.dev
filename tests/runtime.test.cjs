@@ -207,3 +207,26 @@ test("each published page shares its own generated Open Graph and Twitter image"
         }
     });
 });
+
+test("Form 01-B uses the same full-width path on the homepage, profile and favicon", async () => {
+    await session({ reducedMotion: "reduce" }, async page => {
+        await page.goto("/");
+        const mark = page.locator('main svg[viewBox="0 0 1000 303"] path');
+        const d = await mark.getAttribute("d");
+        const bounds = await mark.evaluate(el => el.getBBox().width);
+        assert.ok(Math.abs(bounds - 1000) < 0.5);
+        const icon = await page.locator('link[rel="icon"]').first().getAttribute("href");
+        await page.goto("/about");
+        const profile = await page.locator('img[alt="Mustacho"]').first().getAttribute("src");
+        for (const url of ["/logo.svg", icon, profile]) {
+            const response = await page.request.get(url);
+            assert.equal(response.status(), 200);
+            assert.match(response.headers()["content-type"], /image\/svg\+xml/);
+            const shape = await page.evaluate(svg => {
+                const path = new DOMParser().parseFromString(svg, "image/svg+xml").querySelector("path");
+                return path.getAttribute("d");
+            }, await response.text());
+            assert.equal(shape, d, url);
+        }
+    });
+});
