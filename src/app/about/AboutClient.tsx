@@ -18,7 +18,7 @@ import { FaDiscord, FaGithub } from "react-icons/fa6";
 const facts = [
     { icon: HiMapPin, label: "Location", value: "Istanbul, Türkiye" },
     { icon: HiAcademicCap, label: "School", value: "Science High School" },
-    { icon: HiCommandLine, label: "Focus", value: "Discord Bots & Web Development" },
+    { icon: HiCommandLine, label: "Focus", value: "Web Development" },
     { icon: HiUserGroup, label: "Community", value: "Managing multiple communities" },
 ];
 
@@ -103,7 +103,7 @@ export default function AboutClient() {
                             className="text-base md:text-lg leading-relaxed max-w-lg"
                             style={{ color: "var(--text-muted)" }}
                         >
-                            High school student from Istanbul. I build Discord bots and websites,
+                            High school student from Istanbul. I build websites
                             and manage a couple of online communities. Eventually I want to
                             get into electronics and hardware projects.
                         </motion.p>

@@ -116,7 +116,7 @@ export default function ContactClient() {
             case "whoami":
                 out = [
                     { type: "output", text: "  Mustacho — high school student from Istanbul." },
-                    { type: "output", text: "  I build Discord bots and websites." },
+                    { type: "output", text: "  I build websites." },
                     { type: "output", text: "  I manage a couple of online communities." },
                     { type: "output", text: "" },
                     { type: "output", text: "  Location  : Istanbul, Turkey" },

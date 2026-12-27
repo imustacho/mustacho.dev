@@ -69,11 +69,6 @@
                 "name": "REST APIs",
                 "icon": "SiPostman",
                 "projects": ["overseer", "bubble", "evliyacelebi", "chesse"]
-            },
-            {
-                "name": "Discord.js",
-                "icon": "SiDiscord",
-                "projects": ["chesse", "overseer", "bubble", "hungerfall"]
             }
         ]
     },

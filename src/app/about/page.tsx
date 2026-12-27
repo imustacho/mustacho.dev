@@ -4,13 +4,13 @@ import { getSocialImage, getTwitterMetadata } from "@/lib/social-image";
 
 export const metadata: Metadata = {
     title: "About",
-    description: "Learn more about Mustacho — high school student and developer from Istanbul, building bots, websites, and exploring electronics.",
+    description: "Learn more about Mustacho — high school student and developer from Istanbul, building websites and exploring electronics.",
     alternates: {
         canonical: "/about",
     },
     openGraph: {
         title: "About | Mustacho",
-        description: "Learn more about Mustacho — high school student and developer from Istanbul, building bots, websites, and exploring electronics.",
+        description: "Learn more about Mustacho — high school student and developer from Istanbul, building websites and exploring electronics.",
         url: "https://mustacho.dev/about",
         images: [getSocialImage("/about", "About | Mustacho")],
     },

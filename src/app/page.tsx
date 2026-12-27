@@ -3,7 +3,7 @@ import HomeClient from "@/components/HomeClient";
 
 export const metadata: Metadata = {
     title: "Mustacho — Developer & Student",
-    description: "Personal website and portfolio of Mustacho. Developer building Discord bots, AI tools, desktop applications, and web experiments.",
+    description: "Personal website and portfolio of Mustacho. Developer building AI tools, desktop applications, and web experiments.",
     alternates: {
         canonical: "/",
     },
