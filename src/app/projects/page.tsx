@@ -4,17 +4,17 @@ import { getSocialImage, getTwitterMetadata } from "@/lib/social-image";
 
 export const metadata: Metadata = {
     title: "Projects",
-    description: "New projects are coming soon.",
+    description: "Explore Recast, my offline file converter for Windows, macOS, and Linux.",
     alternates: {
         canonical: "/projects",
     },
     openGraph: {
         title: "Projects | Mustacho",
-        description: "New projects are coming soon.",
+        description: "Explore Recast, my offline file converter for Windows, macOS, and Linux.",
         url: "https://mustacho.dev/projects",
         images: [getSocialImage("/projects", "Projects | Mustacho")],
     },
-    twitter: getTwitterMetadata("/projects", "Projects | Mustacho", "New projects are coming soon."),
+    twitter: getTwitterMetadata("/projects", "Projects | Mustacho", "Explore Recast, my offline file converter for Windows, macOS, and Linux."),
 };
 
 export default function ProjectsPage() {

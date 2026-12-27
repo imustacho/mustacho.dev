@@ -148,20 +148,23 @@ test("all published routes, favicon and local fonts load", async () => {
     });
 });
 
-test("projects show the placeholder and retired project pages return 404", async () => {
+test("projects show Recast and retired project pages return 404", async () => {
     await session({}, async page => {
         await page.goto("/projects");
-        await page.getByText("New projects are coming soon.", { exact: true }).waitFor();
-        assert.equal(await page.locator('main a[href^="/projects/"]').count(), 0);
-        assert.equal(await page.locator("[data-project]").count(), 0);
+        await page.getByRole("heading", { name: "Recast" }).waitFor();
+        assert.ok(await page.locator('main a[href="/projects/recast"]').count() > 0);
+        assert.equal(await page.locator('main a[href^="/projects/"]').count(), 1);
+        await page.locator('main a[href="/projects/recast"]').click();
+        await page.getByRole("heading", { name: "Recast", exact: true }).waitFor();
+        await page.locator('a[href="https://github.com/imustacho/recast"]').waitFor();
 
-        for (const id of ["charged", "recast", "chesse", "overseer", "hungerfall", "pearl", "evliyacelebi"]) {
+        for (const id of ["charged", "chesse", "overseer", "hungerfall", "pearl", "evliyacelebi"]) {
             assert.equal((await page.request.get(`/projects/${id}`)).status(), 404, id);
         }
         const sitemap = await (await page.request.get("/sitemap.xml")).text();
-        assert.ok(!sitemap.includes("https://mustacho.dev/projects/"));
+        assert.ok(sitemap.includes("https://mustacho.dev/projects/recast"));
         await page.goto("/skills");
-        assert.equal(await page.locator('main a[href^="/projects/"]').count(), 0);
+        assert.ok(await page.locator('main a[href="/projects/recast"]').count() > 0);
     });
 });
 

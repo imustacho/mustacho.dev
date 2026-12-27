@@ -38,9 +38,9 @@ const pages: SocialCard[] = [
     {
         path: "/projects",
         title: "Projects",
-        description: "A place for the things I build.\nNew projects are coming soon.",
+        description: "Recast converts media and documents\nwithout uploading your files.",
         label: "IDEAS INTO REALITY",
-        detail: "Something new is taking shape.",
+        detail: "Windows, macOS, and Linux",
         symbol: "+",
     },
     {

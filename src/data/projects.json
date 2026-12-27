@@ -1,1 +1,35 @@
-[]
+[
+    {
+        "id": "recast",
+        "carouselLogo": "/projects/recast/logo.webp",
+        "title": "Recast",
+        "category": "Desktop Applications",
+        "description": "Convert images, videos, audio, and documents offline on Windows, macOS, and Linux.",
+        "longDescription": "I built Recast because I kept running into incompatible file formats, especially WebP. Now I can convert media and documents without uploading them anywhere. The desktop app and command-line tool share the same Rust core.",
+        "features": [
+            "Convert images, video, and audio with bundled FFmpeg",
+            "Convert documents with a local installation of LibreOffice",
+            "Use the multilingual desktop interface or the command line"
+        ],
+        "tags": [
+            "Tauri",
+            "Rust",
+            "React",
+            "TypeScript"
+        ],
+        "skills": [
+            "Rust",
+            "Tauri",
+            "React",
+            "Git & GitHub"
+        ],
+        "codeUrl": "https://github.com/imustacho/recast",
+        "demoUrl": "",
+        "icon": "🔮",
+        "status": "active",
+        "featured": true,
+        "images": [
+            "/projects/recast/preview.png"
+        ]
+    }
+]
