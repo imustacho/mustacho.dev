@@ -4,8 +4,8 @@ import { motion, useMotionValue, useTransform, animate, useReducedMotion } from 
 import { useEffect, useRef } from "react";
 import { mustachePath } from "@/lib/mustache";
 
-const VIEWBOX_W = 1000;
-const SVG_LEFT_X = 15;
+const VIEWBOX_W = 1057.3;
+const SVG_LEFT_X = 0;
 const SVG_RIGHT_X = VIEWBOX_W - SVG_LEFT_X;
 const SVG_MID_X = VIEWBOX_W / 2;
 
@@ -133,8 +133,8 @@ export default function Mustache() {
     return (
         <motion.svg
             ref={svgRef}
-            viewBox="0 0 1000 303"
-            className="mt-8 w-72 overflow-visible select-none md:w-96"
+            viewBox="0 0 1057.3 303"
+            className="mt-8 w-[19.0314rem] max-w-[96vw] overflow-visible select-none md:w-[25.3752rem]"
             initial={{ filter: "drop-shadow(0px 6px 12px var(--shadow))" }}
             whileHover={{ filter: "drop-shadow(0px 14px 24px var(--shadow-strong))" }}
             transition={{ duration: 0.3 }}

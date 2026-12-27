@@ -208,13 +208,13 @@ test("each published page shares its own generated Open Graph and Twitter image"
     });
 });
 
-test("Form 01-B uses the same 97% width path on the homepage, profile and favicon", async () => {
+test("Form 01-B uses the same widened path on the homepage, profile and favicon", async () => {
     await session({ reducedMotion: "reduce" }, async page => {
         await page.goto("/");
-        const mark = page.locator('main svg[viewBox="0 0 1000 303"] path');
+        const mark = page.locator('main svg[viewBox="0 0 1057.3 303"] path');
         const d = await mark.getAttribute("d");
         const bounds = await mark.evaluate(el => el.getBBox().width);
-        assert.ok(Math.abs(bounds - 970) < 0.5);
+        assert.ok(Math.abs(bounds - 1057.3) < 0.5);
         const icon = await page.locator('link[rel="icon"]').first().getAttribute("href");
         await page.goto("/about");
         const profile = await page.locator('img[alt="Mustacho"]').first().getAttribute("src");

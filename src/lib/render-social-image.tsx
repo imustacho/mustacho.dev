@@ -11,7 +11,7 @@ const paper = "#f5efe6";
 
 function Mustache({ width }: { width: number }) {
     return (
-        <svg width={width} height={width * 303 / 1000} viewBox="0 0 1000 303" fill={ink}>
+        <svg width={width * 1.0573} height={width * 303 / 1000} viewBox="0 0 1057.3 303" fill={ink}>
             <path d={mustachePath()} />
         </svg>
     );

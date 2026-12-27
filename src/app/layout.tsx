@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     authors: [{ name: "Mustacho", url: "https://mustacho.dev" }],
     creator: "Mustacho",
     icons: {
-        icon: [{ url: "/mustache.svg?v=form97", type: "image/svg+xml" }],
-        shortcut: "/mustache.svg?v=form97",
+        icon: [{ url: "/mustache.svg?v=form10573", type: "image/svg+xml" }],
+        shortcut: "/mustache.svg?v=form10573",
         apple: SITE_IMAGE_URL,
     },
     openGraph: {
